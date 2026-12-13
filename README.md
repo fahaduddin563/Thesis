@@ -87,7 +87,3 @@ No data is stored in this repository.
 4. Models: SVM on texture features, this baseline CNN, one pretrained CNN, one vision transformer.
 5. Random vs. grouped split comparison (RQ2); cross-source tests and source probe (RQ3).
 
-## AI assistance
-
-Parts of the code in this repository were written with the help of an AI assistant (Claude).
-All code is reviewed and run by the author, who is responsible for it.
